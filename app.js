@@ -16,6 +16,7 @@ onePiece.addEventListener("mouseleave", () => {
 
 chosenAnime.forEach(p => {
     p.addEventListener("click", () => {
+        alert("Bedankt voor het nakijken");
         window.open("https://www.crunchyroll.com", "_blank");
     });
 });
